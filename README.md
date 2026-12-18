@@ -11,4 +11,5 @@ Peers' median P/E implies Tk 15.70, showing how richly the 2021 DSE market was p
   unlevered FCF, WACC (CAPM), DCF, sensitivity table, peer comps, football field
 
 **Data:** Company prospectus (audited FY2016–FY2020), DSE, Investing.com, Damodaran (July 2021)
-[Football Field](Football Field- BDTFBL Valuation.png)
+[Football Field]<img width="760" height="376" alt="Football Field- BDTFBL Valuation" src="https://github.com/user-attachments/assets/a777a899-abf4-4389-aa27-0b7bf5fcd57a" />
+
