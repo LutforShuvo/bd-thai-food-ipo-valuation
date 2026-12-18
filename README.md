@@ -1,4 +1,4 @@
-<img width="760" height="376" alt="Football Field- BDTFBL Valuation" src="https://github.com/user-attachments/assets/2cc4319a-3f98-4a6b-ada1-2d0443c8d5fd" /># BD Thai Food & Beverage Ltd – IPO Valuation (DSE, 2021)
+# BD Thai Food & Beverage Ltd – IPO Valuation (DSE, 2021)
 
 Valuation of BD Thai Food's 2021 fixed-price IPO (Tk 10/share, Tk 150m raised).
 
